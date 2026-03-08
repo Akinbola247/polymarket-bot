@@ -1,0 +1,18 @@
+# Polymarket LMSR Trading Bot — Dependencies
+# Python 3.11+ required (tested on 3.14)
+
+# HTTP & Async
+httpx==0.27.0
+websockets==12.0
+
+# Math (scipy removed — not needed, no Fortran compiler required)
+numpy==2.2.3
+
+# Utilities
+python-dotenv==1.0.1
+loguru==0.7.2
+schedule==1.2.1
+
+# Dev / Testing
+pytest==8.2.0
+pytest-asyncio==0.23.6
